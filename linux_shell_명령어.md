@@ -29,4 +29,3 @@ _&_ : 프로세스를 백그라운드에서 실행. 쉘 프롬프트를 다시 �
  > ps -o format : 원하는 출력 형식을 지정할 수 있습니다.  
  > ps --sort=column 또는 ps aux --sort=-%cpu : 지정된 열을 기준으로 출력을 정렬합니다.  
 
-글자색은 <span style="color:red">span HTML태그를 이용</span>하면 됩니다.
